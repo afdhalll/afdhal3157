@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">praktikum 1</string>
+    <string name="welcome_message">SELAMAT DATANG!</string>
+    <string name="email">masukkan email</string>
+    <string name="password">masukkan password</string>
+    <string name="login">LOGIN</string>
+</resources>
